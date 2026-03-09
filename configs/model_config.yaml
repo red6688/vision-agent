@@ -1,0 +1,4 @@
+vision_model_path: '/home/user/Downloads/siglip-so400m-patch14-384'
+llm_model_path: '/home/user/Downloads/Qwen2.5-0.5B-Instruct'
+freeze_vision_model: true
+image_pad_num: 49

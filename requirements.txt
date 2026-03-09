@@ -1,0 +1,11 @@
+transformers
+torch
+Pillow
+requests
+gradio
+accelerate
+sentencepiece
+protobuf
+PyYAML
+paddlepaddle
+paddleocr
